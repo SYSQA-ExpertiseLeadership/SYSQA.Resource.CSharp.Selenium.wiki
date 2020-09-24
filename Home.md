@@ -4,10 +4,16 @@ In deze wiki kun je meer informatie vinden over de opzet van het project en de r
 
 Ons doel is dat wanneer je de hele wiki hebt gelezen je weet waarom we bepaalde elementen zo hebben opgezet en wanneer je van onze opzet af zou kunnen wijken.
 
+## Uitgangspunten
+
+In deze wiki gaan we er van uit dat je naar het project gekeken hebt en opzoek bent naar antwoorden op specifieke vragen.
+
+Daarnaast gaan we niet al te veel in op C# syntax gerelateerde zaken. Voor syntax vragen mag je ons altijd bellen of mailen.
+
 ## Legenda
 
 Om een beetje duidelijkheid te scheppen willen we in deze wiki opmaak gebruiken om iets te zeggen over hoe je de text moet interpeteren.
-Hieronder een kleine legenda
+Hieronder een kleine legenda.
 
 ### Ubiquitous Language 
 
