@@ -12,7 +12,7 @@ Daarnaast gaan we niet al te veel in op C# syntax gerelateerde zaken. Voor synta
 
 ## Legenda
 
-Om een beetje duidelijkheid te scheppen willen we in deze wiki opmaak gebruiken om iets te zeggen over hoe je de text moet interpeteren.
+Om een beetje duidelijkheid te scheppen willen we in deze wiki opmaak gebruiken om iets te zeggen over hoe je de text moet interpreteren.
 Hieronder een kleine legenda.
 
 ### Ubiquitous Language 
@@ -21,9 +21,9 @@ De term ubiquitous language wordt vaak gebruikt om te benadrukken dat verschille
 
 Voor een verkoper is een klant iemand aan wie hij mogelijk zijn product kan verkopen, voor een support medewerker in het zelfde bedrijf is een klant iemand die het product al gekocht heeft.
 
-Ook binnen dit project zullen termen gebruikt worden die verschillend te interpeteren zijn. Om begrip te versoepelen worden deze termen zo veel mogelijk aangegeven met een `een eigen opmaak`. Wanneer een woord deze opmaak heeft kun je de definitie zoals gebruikt in dit project in [het woordenboek](https://github.com/SYSQA-ExpertiseLeadership/SYSQA.Resource.CSharp.Selenium/wiki/Woordenboek) vinden.
+Ook binnen dit project zullen termen gebruikt worden die verschillend te interpreteren zijn. Om begrip te versoepelen worden deze termen zo veel mogelijk aangegeven met een `een eigen opmaak`. Wanneer een woord deze opmaak heeft kun je de definitie zoals gebruikt in dit project in [het woordenboek](https://github.com/SYSQA-ExpertiseLeadership/SYSQA.Resource.CSharp.Selenium/wiki/Woordenboek) vinden.
 
-### Code bloken
+### Code blokken
 
 Soms is code makkelijker te laten zien dan te beschrijven. In deze gevallen zullen we een code blok gebruiken.
 
@@ -31,7 +31,7 @@ Soms is code makkelijker te laten zien dan te beschrijven. In deze gevallen zull
 var x = 1;
 ```
 
-Let bij een code blok goed op de taal waarin de code geschreven is (vaak aan de highliting te zien). Zo is het code blok hier boven C# en hier onder een command line regel.
+Let bij een code blok goed op de taal waarin de code geschreven is (vaak aan de highlighting te zien). Zo is het code blok hier boven C# en hier onder een command line regel.
 
 ``` PowerShell
 git pull -b 'asd'
